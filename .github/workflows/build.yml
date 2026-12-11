@@ -18,7 +18,8 @@ jobs:
       - name: Pre-install working Android SDK build-tools
         run: |
           mkdir -p ~/.buildozer/android/platform/android-sdk/cmdline-tools
-          wget -q https://google.com -O cmdtools.zip
+          URL="https://google.com"
+          wget -q "$URL" -O cmdtools.zip
           unzip -q cmdtools.zip -d ~/.buildozer/android/platform/android-sdk/cmdline-tools
           mv ~/.buildozer/android/platform/android-sdk/cmdline-tools/cmdline-tools ~/.buildozer/android/platform/android-sdk/cmdline-tools/latest
           yes | ~/.buildozer/android/platform/android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=$HOME/.buildozer/android/platform/android-sdk "platform-tools" "platforms;android-33" "build-tools;33.0.2"
