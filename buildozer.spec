@@ -1,0 +1,16 @@
+[app]
+title = MAXBOT
+package.name = maxbot
+package.domain = org.maxbot
+source.dir = .
+source.include_exts = py,png,jpg,kv,atlas
+version = 1.0
+requirements = python3,kivy,pyjnius,android
+orientation = portrait
+fullscreen = 0
+android.permissions = INTERNET
+android.archs = arm64-v8a
+
+[buildozer]
+log_level = 2
+warn_on_root = 1
